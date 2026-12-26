@@ -1,0 +1,55 @@
+[client]
+showSidebarNavigation = false  # app/components/sidebar.py draws the navigation.
+toolbarMode = "viewer"
+
+[server]
+enableStaticServing = true  # Serves the fonts in app/static.
+maxUploadSize = 10
+
+[browser]
+gatherUsageStats = false
+
+# Settings shared by both themes. Keep the colours in step with app/components/theme.py.
+[theme]
+baseRadius = "0.75rem"
+font = "Figtree, sans-serif"
+headingFont = "Bricolage Grotesque, sans-serif"
+
+[[theme.fontFaces]]
+family = "Figtree"
+url = "app/static/figtree.woff2"
+weight = "300 900"
+
+[[theme.fontFaces]]
+family = "Bricolage Grotesque"
+url = "app/static/bricolage-grotesque.woff2"
+weight = "200 800"
+
+[theme.light]
+primaryColor = "#0B7A55"
+backgroundColor = "#F6F8F7"
+secondaryBackgroundColor = "#EDF1EF"
+textColor = "#17211D"
+borderColor = "#DFE5E2"
+# Streamlit's information boxes use its "blue"; make them green.
+blueColor = "#0B7A55"
+blueBackgroundColor = "#DDF3E8"
+blueTextColor = "#0F4D38"
+
+[theme.light.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EDF1EF"
+
+[theme.dark]
+primaryColor = "#1E9166"
+backgroundColor = "#101614"
+secondaryBackgroundColor = "#222C28"
+textColor = "#E8EFEB"
+borderColor = "#2E3A35"
+blueColor = "#4CC596"
+blueBackgroundColor = "#173A2D"
+blueTextColor = "#A9E8CC"
+
+[theme.dark.sidebar]
+backgroundColor = "#161E1B"
+secondaryBackgroundColor = "#26332D"

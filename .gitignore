@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Secrets and local settings
+.env
+.streamlit/secrets.toml
+
+# Dataset files (downloaded automatically)
+data/
+*.npz
+*.gz
+
+# Generated figures
+notebooks/output/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# The trained models in artifacts/ are small and are meant to be committed.

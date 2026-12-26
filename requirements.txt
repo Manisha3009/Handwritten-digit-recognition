@@ -1,0 +1,26 @@
+# Python 3.11 to 3.14 (64-bit). Tested on Python 3.12.
+# The ranges let pip choose the right build for your Python version.
+
+# Machine learning. Linux (Streamlit Community Cloud) gets the smaller CPU build.
+tensorflow>=2.22,<2.23; platform_system != "Linux"
+tensorflow-cpu>=2.22,<2.23; platform_system == "Linux"
+keras>=3.14,<4
+scikit-learn>=1.5,<2
+
+# Image processing. "headless" OpenCV needs no desktop libraries, so it also runs in the cloud.
+opencv-python-headless>=4.10,<6
+pillow>=11,<14
+numpy>=1.26,<3
+
+# Web app
+# Held at one release, because the theme switch depends on its menu.
+streamlit>=1.69,<1.70
+streamlit-drawable-canvas>=0.13,<0.14
+pandas>=2.2,<4
+
+# Charts
+matplotlib>=3.9,<4
+plotly>=6,<8
+
+# Tests
+pytest>=8,<10
